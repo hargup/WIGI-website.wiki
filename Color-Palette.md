@@ -1,4 +1,4 @@
-@fsoong  call's this the "Merchant" palette.
+@fsoong  calls this the "Merchant" palette.
 So when we refer to colors we mean:
 
 ```
